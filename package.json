@@ -1,0 +1,44 @@
+{
+  "name": "flex-reward",
+  "version": "1.0.0",
+  "description": "Universal reward calculation engine for loyalty platforms and gamification systems",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "calculate": "node src/cli.js",
+    "demo": "node examples/demo.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "joi": "^17.9.2",
+    "lodash": "^4.17.21",
+    "moment": "^2.29.4",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "compression": "^1.7.4"
+  },
+  "devDependencies": {
+    "jest": "^29.6.2",
+    "nodemon": "^3.0.1",
+    "supertest": "^6.3.3"
+  },
+  "keywords": [
+    "rewards",
+    "loyalty",
+    "gamification",
+    "points",
+    "tiers",
+    "streaks",
+    "multipliers",
+    "calculation-engine"
+  ],
+  "author": "Aikaara",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
